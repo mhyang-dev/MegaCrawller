@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T00:44:04+09:00",
+  "updated_at": "2026-11-30T13:46:01+09:00",
   "kr_port": [
 
   ],
@@ -7,9 +7,9 @@
     {
       "code": "095610",
       "name": "테스",
-      "price": "85,900",
-      "change": "7,300",
-      "change_pct": 9.29,
+      "price": "90,800",
+      "change": "4,900",
+      "change_pct": 5.7,
       "direction": "RISING",
       "market": "KOSDAQ",
       "market_cap_eok": null,
@@ -36,9 +36,9 @@
     {
       "code": "317330",
       "name": "덕산테코피아",
-      "price": "8,400",
-      "change": "960",
-      "change_pct": 12.9,
+      "price": "8,820",
+      "change": "400",
+      "change_pct": 4.75,
       "direction": "RISING",
       "market": "KOSDAQ",
       "market_cap_eok": null,
@@ -65,9 +65,9 @@
     {
       "code": "015760",
       "name": "한국전력",
-      "price": "26,150",
-      "change": "600",
-      "change_pct": 2.35,
+      "price": "26,500",
+      "change": "350",
+      "change_pct": 1.34,
       "direction": "RISING",
       "market": "KOSPI",
       "market_cap_eok": null,
@@ -94,10 +94,10 @@
     {
       "code": "004170",
       "name": "신세계",
-      "price": "263,500",
-      "change": "-11,000",
-      "change_pct": -4.01,
-      "direction": "FALLING",
+      "price": "264,500",
+      "change": "1,000",
+      "change_pct": 0.38,
+      "direction": "RISING",
       "market": "KOSPI",
       "market_cap_eok": null,
       "market_cap_formatted": null,
@@ -123,9 +123,9 @@
     {
       "code": "278470",
       "name": "에이피알",
-      "price": "299,500",
-      "change": "1,000",
-      "change_pct": 0.34,
+      "price": "304,000",
+      "change": "4,500",
+      "change_pct": 1.5,
       "direction": "RISING",
       "market": "KOSPI",
       "market_cap_eok": null,
@@ -160,26 +160,26 @@
     {
       "code": "GOOGL",
       "name": "Alphabet Inc.",
-      "price": "364,234",
-      "price_usd": "$272.92",
-      "change": "240",
-      "change_pct": -0.0,
-      "direction": "FALLING",
+      "price": "365,537",
+      "price_usd": "$274.96",
+      "change": "2,473",
+      "change_pct": 0.01,
+      "direction": "RISING",
       "currency": "USD",
       "market": "US",
       "category": "us_watch",
       "fics": "Internet Content & Information",
-      "per": 17.8,
-      "market_cap_eok": 44778877,
-      "market_cap_formatted": "4,477.9조",
+      "per": 18.0,
+      "market_cap_eok": 44939157,
+      "market_cap_formatted": "4,493.9조",
       "market_cap_usd_formatted": "$3.4T",
       "analyst_target": {
-        "avg": 527303,
-        "avg_formatted": "527,303",
-        "avg_usd": "$395.11",
-        "count": 54
+        "avg": 525141,
+        "avg_formatted": "525,141",
+        "avg_usd": "$395.02",
+        "count": 53
       },
-      "upside_pct": 44.8
+      "upside_pct": 43.7
     }
   ],
   "us_watch": [
