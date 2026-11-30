@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T13:46:01+09:00",
+  "updated_at": "2026-12-01T01:21:12+09:00",
   "kr_port": [
 
   ],
@@ -7,9 +7,9 @@
     {
       "code": "095610",
       "name": "테스",
-      "price": "90,800",
-      "change": "4,900",
-      "change_pct": 5.7,
+      "price": "91,900",
+      "change": "6,000",
+      "change_pct": 6.98,
       "direction": "RISING",
       "market": "KOSDAQ",
       "market_cap_eok": null,
@@ -36,9 +36,9 @@
     {
       "code": "317330",
       "name": "덕산테코피아",
-      "price": "8,820",
-      "change": "400",
-      "change_pct": 4.75,
+      "price": "8,830",
+      "change": "410",
+      "change_pct": 4.87,
       "direction": "RISING",
       "market": "KOSDAQ",
       "market_cap_eok": null,
@@ -65,9 +65,9 @@
     {
       "code": "015760",
       "name": "한국전력",
-      "price": "26,500",
-      "change": "350",
-      "change_pct": 1.34,
+      "price": "26,650",
+      "change": "500",
+      "change_pct": 1.91,
       "direction": "RISING",
       "market": "KOSPI",
       "market_cap_eok": null,
@@ -94,9 +94,9 @@
     {
       "code": "004170",
       "name": "신세계",
-      "price": "264,500",
-      "change": "1,000",
-      "change_pct": 0.38,
+      "price": "268,500",
+      "change": "5,000",
+      "change_pct": 1.9,
       "direction": "RISING",
       "market": "KOSPI",
       "market_cap_eok": null,
@@ -123,9 +123,9 @@
     {
       "code": "278470",
       "name": "에이피알",
-      "price": "304,000",
-      "change": "4,500",
-      "change_pct": 1.5,
+      "price": "307,000",
+      "change": "7,500",
+      "change_pct": 2.5,
       "direction": "RISING",
       "market": "KOSPI",
       "market_cap_eok": null,
@@ -160,26 +160,26 @@
     {
       "code": "GOOGL",
       "name": "Alphabet Inc.",
-      "price": "365,537",
-      "price_usd": "$274.96",
-      "change": "2,473",
-      "change_pct": 0.01,
+      "price": "384,942",
+      "price_usd": "$290.22",
+      "change": "20,241",
+      "change_pct": 0.06,
       "direction": "RISING",
       "currency": "USD",
       "market": "US",
       "category": "us_watch",
       "fics": "Internet Content & Information",
-      "per": 18.0,
-      "market_cap_eok": 44939157,
-      "market_cap_formatted": "4,493.9조",
-      "market_cap_usd_formatted": "$3.4T",
+      "per": 19.0,
+      "market_cap_eok": 47324770,
+      "market_cap_formatted": "4,732.5조",
+      "market_cap_usd_formatted": "$3.6T",
       "analyst_target": {
-        "avg": 525141,
-        "avg_formatted": "525,141",
+        "avg": 523941,
+        "avg_formatted": "523,941",
         "avg_usd": "$395.02",
         "count": 53
       },
-      "upside_pct": 43.7
+      "upside_pct": 36.1
     }
   ],
   "us_watch": [
