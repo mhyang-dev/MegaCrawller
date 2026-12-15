@@ -1,59 +1,59 @@
 ---
-fetched_at: 2026-12-14 20:12 KST
+fetched_at: 2026-12-16 02:13 KST
 kr_indices:
 - code: KOSPI
   name: KOSPI
-  price: '5,131.24'
-  change: '66.92'
-  change_pct: 1.32
-  direction: RISING
+  price: '5,010.04'
+  change: "-121.20"
+  change_pct: -2.36
+  direction: FALLING
 - code: KOSDAQ
   name: KOSDAQ
-  price: '734.17'
-  change: '26.29'
-  change_pct: 3.71
+  price: '740.52'
+  change: '6.35'
+  change_pct: 0.86
   direction: RISING
 us_indices:
 - code: "^IXIC"
   name: NASDAQ
-  price: '23587.96'
-  change: "-475.42"
-  change_pct: -1.98
+  price: '23330.57'
+  change: "-257.39"
+  change_pct: -1.09
   direction: FALLING
 - code: "^GSPC"
   name: S&P 500
-  price: '7066.17'
-  change: "-191.9"
-  change_pct: -2.64
+  price: '6945.75'
+  change: "-120.42"
+  change_pct: -1.7
   direction: FALLING
 - code: "^DJI"
   name: Dow Jones
-  price: '48993.88'
-  change: "-1741.29"
-  change_pct: -3.43
+  price: '47917.99'
+  change: "-1075.89"
+  change_pct: -2.2
   direction: FALLING
 fx_rates:
 - code: USDKRW=X
   name: USD/KRW
-  price: '1326.49'
-  change: '0.58'
-  change_pct: 0.04
+  price: '1340.43'
+  change: '17.11'
+  change_pct: 1.29
   direction: RISING
 - code: EURKRW=X
   name: EUR/KRW
-  price: '1426.6'
-  change: "-1.84"
-  change_pct: -0.13
-  direction: FALLING
+  price: '1442.4'
+  change: '60.11'
+  change_pct: 4.35
+  direction: RISING
 - code: JPYKRW=X
   name: 100JPY/KRW
-  price: '817.0'
-  change: "-4.0"
-  change_pct: -0.46
-  direction: FALLING
+  price: '826.0'
+  change: '6.0'
+  change_pct: 0.74
+  direction: RISING
 - code: CNYKRW=X
   name: CNY/KRW
-  price: '198.28'
-  change: "-0.12"
-  change_pct: -0.06
-  direction: FALLING
+  price: '200.12'
+  change: '2.42'
+  change_pct: 1.22
+  direction: RISING

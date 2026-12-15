@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T20:14:40+09:00",
+  "updated_at": "2026-12-16T02:18:42+09:00",
   "kr_port": [
 
   ],
@@ -7,9 +7,9 @@
     {
       "code": "095610",
       "name": "테스",
-      "price": "84,700",
-      "change": "400",
-      "change_pct": 0.47,
+      "price": "86,400",
+      "change": "600",
+      "change_pct": 0.7,
       "direction": "RISING",
       "market": "KOSDAQ",
       "market_cap_eok": null,
@@ -17,29 +17,29 @@
       "investor_streaks": null,
       "disclosure": [
         {
+          "title": "(주)테스 기타 경영사항(자율공시)(배당기준일 안내)",
+          "datetime": "2026-12-15",
+          "url": "https://finance.naver.com/item/news_notice_read.naver?no=226838085&code=095610&page_notice="
+        },
+        {
+          "title": "(주)테스 주주명부폐쇄기간 또는 기준일 설정",
+          "datetime": "2026-12-15",
+          "url": "https://finance.naver.com/item/news_notice_read.naver?no=226819085&code=095610&page_notice="
+        },
+        {
           "title": "(주)테스 변경상장(주식소각)",
           "datetime": "2026-12-14",
           "url": "https://finance.naver.com/item/news_notice_read.naver?no=225655389&code=095610&page_notice="
-        },
-        {
-          "title": "(주)테스 단일판매ㆍ공급계약체결(자율공시)",
-          "datetime": "2026-12-07",
-          "url": "https://finance.naver.com/item/news_notice_read.naver?no=216799470&code=095610&page_notice="
-        },
-        {
-          "title": "(주)테스 자기주식취득 신탁계약 체결 결정",
-          "datetime": "2026-11-26",
-          "url": "https://finance.naver.com/item/news_notice_read.naver?no=203466274&code=095610&page_notice="
         }
       ]
     },
     {
       "code": "317330",
       "name": "덕산테코피아",
-      "price": "9,080",
-      "change": "230",
-      "change_pct": 2.6,
-      "direction": "RISING",
+      "price": "9,070",
+      "change": "0",
+      "change_pct": 0.0,
+      "direction": "UNCHANGED",
       "market": "KOSDAQ",
       "market_cap_eok": null,
       "market_cap_formatted": null,
@@ -65,10 +65,10 @@
     {
       "code": "015760",
       "name": "한국전력",
-      "price": "28,050",
-      "change": "1,550",
-      "change_pct": 5.85,
-      "direction": "RISING",
+      "price": "27,900",
+      "change": "-400",
+      "change_pct": -1.41,
+      "direction": "FALLING",
       "market": "KOSPI",
       "market_cap_eok": null,
       "market_cap_formatted": null,
@@ -94,10 +94,10 @@
     {
       "code": "004170",
       "name": "신세계",
-      "price": "256,500",
-      "change": "7,000",
-      "change_pct": 2.81,
-      "direction": "RISING",
+      "price": "245,000",
+      "change": "-11,500",
+      "change_pct": -4.48,
+      "direction": "FALLING",
       "market": "KOSPI",
       "market_cap_eok": null,
       "market_cap_formatted": null,
@@ -123,29 +123,29 @@
     {
       "code": "278470",
       "name": "에이피알",
-      "price": "304,000",
-      "change": "10,500",
-      "change_pct": 3.58,
-      "direction": "RISING",
+      "price": "302,000",
+      "change": "-1,000",
+      "change_pct": -0.33,
+      "direction": "FALLING",
       "market": "KOSPI",
       "market_cap_eok": null,
       "market_cap_formatted": null,
       "investor_streaks": null,
       "disclosure": [
         {
-          "title": "(주)에이피알 타법인 주식 및 출자증권 양수결정",
-          "datetime": "2026-11-26",
-          "url": "https://finance.naver.com/item/news_notice_read.naver?no=203750242&code=278470&page_notice="
+          "title": "(주)에이피알 주주명부폐쇄기간 또는 기준일 설정",
+          "datetime": "2026-12-15",
+          "url": "https://finance.naver.com/item/news_notice_read.naver?no=227237261&code=278470&page_notice="
         },
         {
-          "title": "(주)에이피알 타법인주식및출자증권취득결정",
-          "datetime": "2026-11-26",
-          "url": "https://finance.naver.com/item/news_notice_read.naver?no=203745177&code=278470&page_notice="
+          "title": "(주)에이피알 단기차입금증가결정",
+          "datetime": "2026-12-15",
+          "url": "https://finance.naver.com/item/news_notice_read.naver?no=227205091&code=278470&page_notice="
         },
         {
-          "title": "(주)에이피알 불성실공시법인지정",
-          "datetime": "2026-11-11",
-          "url": "https://finance.naver.com/item/news_notice_read.naver?no=186309282&code=278470&page_notice="
+          "title": "(주)에이피알 (정정)타법인 주식 및 출자증권 양수결정",
+          "datetime": "2026-12-15",
+          "url": "https://finance.naver.com/item/news_notice_read.naver?no=227166870&code=278470&page_notice="
         }
       ]
     }
@@ -160,26 +160,26 @@
     {
       "code": "GOOGL",
       "name": "Alphabet Inc.",
-      "price": "356,627",
-      "price_usd": "$268.85",
-      "change": "4,152",
-      "change_pct": -0.01,
+      "price": "355,676",
+      "price_usd": "$265.34",
+      "change": "1,669",
+      "change_pct": -0.0,
       "direction": "FALLING",
       "currency": "USD",
       "market": "US",
       "category": "us_watch",
       "fics": "Internet Content & Information",
-      "per": 17.4,
-      "market_cap_eok": 43843702,
-      "market_cap_formatted": "4,384.4조",
+      "per": 17.2,
+      "market_cap_eok": 43726856,
+      "market_cap_formatted": "4,372.7조",
       "market_cap_usd_formatted": "$3.3T",
       "analyst_target": {
-        "avg": 520197,
-        "avg_formatted": "520,197",
-        "avg_usd": "$392.16",
+        "avg": 525907,
+        "avg_formatted": "525,907",
+        "avg_usd": "$392.34",
         "count": 55
       },
-      "upside_pct": 45.9
+      "upside_pct": 47.9
     }
   ],
   "us_watch": [
