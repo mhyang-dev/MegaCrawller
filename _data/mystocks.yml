@@ -1,11 +1,11 @@
 ---
-fetched_at: 2026-12-17 12:42 KST
+fetched_at: 2026-12-17 19:40 KST
 stocks:
 - code: '005930'
   name: 삼성전자
-  price: '176,700'
-  change: '2,700'
-  change_pct: 1.55
+  price: '180,600'
+  change: '6,600'
+  change_pct: 3.79
   direction: RISING
   market: KOSPI
   category: stock
@@ -24,15 +24,15 @@ stocks:
   - title: 삼성전자(주) 타법인 주식 및 출자증권 취득결정(종속회사의 주요경영사항)
     datetime: '2026-12-09'
     url: https://finance.naver.com/item/news_notice_read.naver?no=218714570&code=005930&page_notice=
-  opinion: 소폭 상승하며 긍정적 흐름 유지.
+  opinion: 당일 3.79% 급등하며 강한 매수세 유입 중.
   fics:
   indu_per:
   investor_streaks:
 - code: '000660'
   name: SK하이닉스
-  price: '1,215,000'
-  change: '39,000'
-  change_pct: 3.32
+  price: '1,240,000'
+  change: '64,000'
+  change_pct: 5.44
   direction: RISING
   market: KOSPI
   category: stock
@@ -42,24 +42,24 @@ stocks:
   market_cap_formatted:
   upside_pct:
   disclosure:
+  - title: 에스케이하이닉스(주) 조회공시 요구(풍문 또는 보도)에 대한 답변(미확정)
+    datetime: '2026-12-17'
+    url: https://finance.naver.com/item/news_notice_read.naver?no=235336814&code=000660&page_notice=
   - title: 에스케이하이닉스(주) 주주명부폐쇄기간 또는 기준일 설정
     datetime: '2026-12-15'
     url: https://finance.naver.com/item/news_notice_read.naver?no=227182372&code=000660&page_notice=
   - title: 에스케이하이닉스(주) 자기주식 처분 결정
     datetime: '2026-12-10'
     url: https://finance.naver.com/item/news_notice_read.naver?no=221516119&code=000660&page_notice=
-  - title: 에스케이하이닉스(주) 조회공시 요구(풍문 또는 보도)에 대한 답변(부인)
-    datetime: '2026-12-08'
-    url: https://finance.naver.com/item/news_notice_read.naver?no=217846230&code=000660&page_notice=
-  opinion: 당일 3.32% 급등하며 강한 매수세 유입 중.
+  opinion: 당일 5.44% 급등하며 강한 매수세 유입 중.
   fics:
   indu_per:
   investor_streaks:
 - code: '009150'
   name: 삼성전기
-  price: '977,000'
-  change: '31,000'
-  change_pct: 3.28
+  price: '990,000'
+  change: '44,000'
+  change_pct: 4.65
   direction: RISING
   market: KOSPI
   category: stock
@@ -78,16 +78,16 @@ stocks:
   - title: 삼성전기(주) (정정)타법인주식및출자증권취득결정
     datetime: '2026-11-05'
     url: https://finance.naver.com/item/news_notice_read.naver?no=180426239&code=009150&page_notice=
-  opinion: 당일 3.28% 급등하며 강한 매수세 유입 중.
+  opinion: 당일 4.65% 급등하며 강한 매수세 유입 중.
   fics:
   indu_per:
   investor_streaks:
 - code: '005380'
   name: 현대차
-  price: '261,500'
-  change: "-4,500"
-  change_pct: -1.69
-  direction: FALLING
+  price: '266,500'
+  change: '500'
+  change_pct: 0.19
+  direction: RISING
   market: KOSPI
   category: stock
   per:
@@ -105,15 +105,15 @@ stocks:
   - title: 현대자동차(주) 영업(잠정)실적(공정공시)
     datetime: '2026-12-01'
     url: https://finance.naver.com/item/news_notice_read.naver?no=209279342&code=005380&page_notice=
-  opinion: 소폭 하락하며 숨 고르기 국면.
+  opinion: 소폭 상승하며 긍정적 흐름 유지.
   fics:
   indu_per:
   investor_streaks:
 - code: '012330'
   name: 현대모비스
-  price: '389,500'
-  change: '7,500'
-  change_pct: 1.96
+  price: '393,000'
+  change: '11,000'
+  change_pct: 2.88
   direction: RISING
   market: KOSPI
   category: stock
@@ -138,9 +138,9 @@ stocks:
   investor_streaks:
 - code: '032830'
   name: 삼성생명
-  price: '260,000'
-  change: '14,500'
-  change_pct: 5.91
+  price: '264,000'
+  change: '18,500'
+  change_pct: 7.54
   direction: RISING
   market: KOSPI
   category: stock
@@ -159,15 +159,15 @@ stocks:
   - title: 삼성생명보험(주) 연결재무제표기준영업(잠정)실적(공정공시)
     datetime: '2026-11-12'
     url: https://finance.naver.com/item/news_notice_read.naver?no=187861082&code=032830&page_notice=
-  opinion: 당일 5.91% 급등하며 강한 매수세 유입 중.
+  opinion: 당일 7.54% 급등하며 강한 매수세 유입 중.
   fics:
   indu_per:
   investor_streaks:
 - code: '069960'
   name: 현대백화점
-  price: '79,800'
-  change: "-700"
-  change_pct: -0.87
+  price: '79,400'
+  change: "-1,100"
+  change_pct: -1.37
   direction: FALLING
   market: KOSPI
   category: stock
@@ -192,9 +192,9 @@ stocks:
   investor_streaks:
 - code: '020000'
   name: 한섬
-  price: '16,610'
-  change: "-340"
-  change_pct: -2.01
+  price: '16,860'
+  change: "-90"
+  change_pct: -0.53
   direction: FALLING
   market: KOSPI
   category: stock
@@ -219,10 +219,10 @@ stocks:
   investor_streaks:
 - code: '278470'
   name: 에이피알
-  price: '296,500'
-  change: "-500"
-  change_pct: -0.17
-  direction: FALLING
+  price: '299,500'
+  change: '2,500'
+  change_pct: 0.84
+  direction: RISING
   market: KOSPI
   category: stock
   per:
@@ -240,33 +240,33 @@ stocks:
   - title: "(주)에이피알 (정정)타법인 주식 및 출자증권 양수결정"
     datetime: '2026-12-15'
     url: https://finance.naver.com/item/news_notice_read.naver?no=227166870&code=278470&page_notice=
-  opinion: 소폭 하락하며 숨 고르기 국면.
+  opinion: 소폭 상승하며 긍정적 흐름 유지.
   fics:
   indu_per:
   investor_streaks:
 - code: '487240'
   name: KODEX AI전력핵심설비
-  price: '27,185'
-  change: '570'
-  change_pct: 2.14
+  price: '27,430'
+  change: '815'
+  change_pct: 3.06
   direction: RISING
   market: KOSPI
   category: etf
   holdings:
 - code: '494670'
   name: TIGER 조선TOP10
-  price: '14,645'
-  change: "-175"
-  change_pct: -1.18
+  price: '14,705'
+  change: "-115"
+  change_pct: -0.78
   direction: FALLING
   market: KOSPI
   category: etf
   holdings:
 - code: '006800'
   name: 미래에셋증권
-  price: '24,250'
-  change: '950'
-  change_pct: 4.08
+  price: '24,900'
+  change: '1,600'
+  change_pct: 6.87
   direction: RISING
   market: KOSPI
   category: stock_watch
@@ -290,9 +290,9 @@ stocks:
   investor_streaks:
 - code: MU
   name: Micron Technology, Inc.
-  price: '1,082,256'
+  price: '1,078,464'
   price_usd: "$801.79"
-  change: '79,004'
+  change: '78,727'
   change_pct: 0.08
   direction: RISING
   currency: USD
@@ -300,12 +300,12 @@ stocks:
   category: us_watch
   fics: Semiconductors
   per: 3.9
-  market_cap_eok: 12282895
-  market_cap_formatted: 1,228.3조
+  market_cap_eok: 12239853
+  market_cap_formatted: 1,224.0조
   market_cap_usd_formatted: "$910B"
   analyst_target:
-    avg: 1882401
-    avg_formatted: '1,882,401'
+    avg: 1875805
+    avg_formatted: '1,875,805'
     avg_usd: "$1394.58"
     count: 45
   upside_pct: 73.9
@@ -415,11 +415,11 @@ kr_stocks_list:
 - code: '267290'
   name: 경동도시가스
   market: KOSPI
-- code: '214390'
-  name: 경보제약
-  market: KOSPI
 - code: '012610'
   name: 경인양행
+  market: KOSPI
+- code: '214390'
+  name: 경보제약
   market: KOSPI
 - code: '012320'
   name: 경동인베스트
@@ -592,11 +592,11 @@ kr_stocks_list:
 - code: '083420'
   name: 그린케미칼
   market: KOSPI
-- code: '214330'
-  name: 금호에이치티
-  market: KOSPI
 - code: '001210'
   name: 금호전기
+  market: KOSPI
+- code: '214330'
+  name: 금호에이치티
   market: KOSPI
 - code: '204620'
   name: 글로벌텍스프리
@@ -616,11 +616,11 @@ kr_stocks_list:
 - code: '402490'
   name: 그린리소스
   market: KOSDAQ
-- code: '186230'
-  name: 그린플러스
-  market: KOSDAQ
 - code: '114450'
   name: 그린생명과학
+  market: KOSDAQ
+- code: '186230'
+  name: 그린플러스
   market: KOSDAQ
 - code: '008870'
   name: 금비
@@ -940,11 +940,11 @@ kr_stocks_list:
 - code: '454910'
   name: 두산로보틱스
   market: KOSPI
-- code: '241560'
-  name: 두산밥캣
-  market: KOSPI
 - code: '336260'
   name: 두산퓨얼셀
+  market: KOSPI
+- code: '241560'
+  name: 두산밥캣
   market: KOSPI
 - code: '000155'
   name: 두산우
@@ -1231,11 +1231,11 @@ kr_stocks_list:
 - code: '070960'
   name: 모나용평
   market: KOSPI
-- code: '005360'
-  name: 모나미
-  market: KOSPI
 - code: '012690'
   name: 모나리자
+  market: KOSPI
+- code: '005360'
+  name: 모나미
   market: KOSPI
 - code: '012860'
   name: 모베이스전자
@@ -1294,11 +1294,11 @@ kr_stocks_list:
 - code: '520094'
   name: 미래에셋 CD금리 플러스 ETN
   market: KOSPI
-- code: '520054'
-  name: 미래에셋 레버리지 코스피200 선물 ETN
-  market: KOSPI
 - code: '003650'
   name: 미창석유
+  market: KOSPI
+- code: '520054'
+  name: 미래에셋 레버리지 코스피200 선물 ETN
   market: KOSPI
 - code: '452200'
   name: 민테크
@@ -1450,6 +1450,9 @@ kr_stocks_list:
 - code: '002070'
   name: 비비안
   market: KOSPI
+- code: '126340'
+  name: 비나텍
+  market: KOSDAQ
 - code: '069540'
   name: 빛과전자
   market: KOSDAQ
@@ -1458,9 +1461,6 @@ kr_stocks_list:
   market: KOSDAQ
 - code: '082920'
   name: 비츠로셀
-  market: KOSDAQ
-- code: '126340'
-  name: 비나텍
   market: KOSDAQ
 - code: '488900'
   name: 비츠로넥스텍
@@ -1480,29 +1480,29 @@ kr_stocks_list:
 - code: '009150'
   name: 삼성전기
   market: KOSPI
-- code: '006400'
-  name: 삼성SDI
-  market: KOSPI
 - code: '005935'
   name: 삼성전자우
+  market: KOSPI
+- code: '006400'
+  name: 삼성SDI
   market: KOSPI
 - code: '018260'
   name: 삼성에스디에스
   market: KOSPI
-- code: '028050'
-  name: 삼성E&A
-  market: KOSPI
 - code: '010140'
   name: 삼성중공업
   market: KOSPI
-- code: '032830'
-  name: 삼성생명
+- code: '028050'
+  name: 삼성E&A
   market: KOSPI
-- code: '207940'
-  name: 삼성바이오로직스
+- code: '028260'
+  name: 삼성물산
   market: KOSPI
 - code: '062040'
   name: 산일전기
+  market: KOSPI
+- code: '032830'
+  name: 삼성생명
   market: KOSPI
 - code: '419120'
   name: 산돌
@@ -1684,9 +1684,6 @@ kr_stocks_list:
 - code: '347700'
   name: 스피어
   market: KOSDAQ
-- code: '424960'
-  name: 스마트레이더시스템
-  market: KOSDAQ
 - code: '253450'
   name: 스튜디오드래곤
   market: KOSDAQ
@@ -1705,11 +1702,14 @@ kr_stocks_list:
 - code: '330730'
   name: 스톤브릿지벤처스
   market: KOSDAQ
-- code: '055550'
-  name: 신한지주
-  market: KOSPI
+- code: '066590'
+  name: 스모트로닉
+  market: KOSDAQ
 - code: '004170'
   name: 신세계
+  market: KOSPI
+- code: '055550'
+  name: 신한지주
   market: KOSPI
 - code: '001720'
   name: 신영증권
@@ -1744,11 +1744,11 @@ kr_stocks_list:
 - code: '480370'
   name: 씨케이솔루션
   market: KOSPI
-- code: '308170'
-  name: 씨티알모빌리티
-  market: KOSPI
 - code: '004920'
   name: 씨아이테크
+  market: KOSPI
+- code: '308170'
+  name: 씨티알모빌리티
   market: KOSPI
 - code: '096530'
   name: 씨젠
@@ -1768,14 +1768,17 @@ kr_stocks_list:
 - code: '264660'
   name: 씨앤지하이테크
   market: KOSDAQ
+- code: '267850'
+  name: 아시아나IDT
+  market: KOSPI
+- code: '020560'
+  name: 아시아나항공
+  market: KOSPI
 - code: '090430'
   name: 아모레퍼시픽
   market: KOSPI
 - code: '002790'
   name: 아모레퍼시픽홀딩스
-  market: KOSPI
-- code: '020560'
-  name: 아시아나항공
   market: KOSPI
 - code: '090435'
   name: 아모레퍼시픽우
@@ -1903,8 +1906,8 @@ kr_stocks_list:
 - code: '244920'
   name: 에이플러스에셋
   market: KOSPI
-- code: '010580'
-  name: 에스엠벡셀
+- code: '097520'
+  name: 엠씨넥스
   market: KOSPI
 - code: '085310'
   name: 엔케이
@@ -1954,9 +1957,6 @@ kr_stocks_list:
 - code: '037950'
   name: 엘컴텍
   market: KOSDAQ
-- code: '097520'
-  name: 엠씨넥스
-  market: KOSPI
 - code: '033160'
   name: 엠케이전자
   market: KOSDAQ
@@ -2074,11 +2074,11 @@ kr_stocks_list:
 - code: '005820'
   name: 원림
   market: KOSPI
-- code: '030530'
-  name: 원익홀딩스
-  market: KOSDAQ
 - code: '240810'
   name: 원익IPS
+  market: KOSDAQ
+- code: '030530'
+  name: 원익홀딩스
   market: KOSDAQ
 - code: '074600'
   name: 원익QnC
@@ -2119,11 +2119,11 @@ kr_stocks_list:
 - code: '123420'
   name: 위메이드플레이
   market: KOSDAQ
-- code: '044340'
-  name: 위닉스
-  market: KOSDAQ
 - code: '459100'
   name: 위츠
+  market: KOSDAQ
+- code: '044340'
+  name: 위닉스
   market: KOSDAQ
 - code: '097800'
   name: 윈팩
@@ -2191,11 +2191,11 @@ kr_stocks_list:
 - code: '007660'
   name: 이수페타시스
   market: KOSPI
-- code: '457190'
-  name: 이수스페셜티케미컬
-  market: KOSPI
 - code: '103590'
   name: 일진전기
+  market: KOSPI
+- code: '457190'
+  name: 이수스페셜티케미컬
   market: KOSPI
 - code: '139480'
   name: 이마트
@@ -2242,8 +2242,8 @@ kr_stocks_list:
 - code: '189300'
   name: 인텔리안테크
   market: KOSDAQ
-- code: '041830'
-  name: 인바디
+- code: '064290'
+  name: 인텍플러스
   market: KOSDAQ
 - code: '003120'
   name: 일성아이에스
@@ -2251,11 +2251,11 @@ kr_stocks_list:
 - code: '088260'
   name: 이리츠코크렙
   market: KOSPI
-- code: '081000'
-  name: 일진다이아
-  market: KOSPI
 - code: '007570'
   name: 일양약품
+  market: KOSPI
+- code: '081000'
+  name: 일진다이아
   market: KOSPI
 - code: '013360'
   name: 일성건설
@@ -2296,11 +2296,11 @@ kr_stocks_list:
 - code: '001322'
   name: 전패가거
   market: SHENZHEN
-- code: '089590'
-  name: 제주항공
-  market: KOSPI
 - code: '030000'
   name: 제일기획
+  market: KOSPI
+- code: '089590'
+  name: 제주항공
   market: KOSPI
 - code: '194370'
   name: 제이에스코퍼레이션
@@ -2602,11 +2602,11 @@ kr_stocks_list:
 - code: '073640'
   name: 테라사이언스
   market: KOSDAQ
-- code: '950250'
-  name: 테라뷰
-  market: KOSDAQ
 - code: '066700'
   name: 테라젠이텍스
+  market: KOSDAQ
+- code: '950250'
+  name: 테라뷰
   market: KOSDAQ
 - code: '191420'
   name: 테고사이언스
@@ -2725,11 +2725,14 @@ kr_stocks_list:
 - code: '041910'
   name: 폴라리스AI파마
   market: KOSDAQ
-- code: '031980'
-  name: 피에스케이홀딩스
-  market: KOSDAQ
 - code: '319660'
   name: 피에스케이
+  market: KOSDAQ
+- code: '032580'
+  name: 피델릭스
+  market: KOSDAQ
+- code: '031980'
+  name: 피에스케이홀딩스
   market: KOSDAQ
 - code: '137400'
   name: 피엔티
@@ -2749,44 +2752,41 @@ kr_stocks_list:
 - code: '452450'
   name: 피아이이
   market: KOSDAQ
-- code: '032580'
-  name: 피델릭스
-  market: KOSDAQ
 - code: '163730'
   name: 핑거
   market: KOSDAQ
 - code: '291810'
   name: 핀텔
   market: KOSDAQ
-- code: '042660'
-  name: 한화오션
-  market: KOSPI
 - code: '042700'
   name: 한미반도체
   market: KOSPI
-- code: '009830'
-  name: 한화솔루션
-  market: KOSPI
-- code: '015760'
-  name: 한국전력
-  market: KOSPI
-- code: '272210'
-  name: 한화시스템
+- code: '042660'
+  name: 한화오션
   market: KOSPI
 - code: '012450'
   name: 한화에어로스페이스
   market: KOSPI
+- code: '272210'
+  name: 한화시스템
+  market: KOSPI
+- code: '009830'
+  name: 한화솔루션
+  market: KOSPI
 - code: '180640'
   name: 한진칼
   market: KOSPI
-- code: '008930'
-  name: 한미사이언스
+- code: '015760'
+  name: 한국전력
   market: KOSPI
-- code: '086790'
-  name: 하나금융지주
+- code: '489790'
+  name: 한화비전
   market: KOSPI
-- code: '128940'
-  name: 한미약품
+- code: '082740'
+  name: 한화엔진
+  market: KOSPI
+- code: '047810'
+  name: 한국항공우주
   market: KOSPI
 - code: '352820'
   name: 하이브
@@ -2842,8 +2842,8 @@ kr_stocks_list:
 - code: '012330'
   name: 현대모비스
   market: KOSPI
-- code: '001450'
-  name: 현대해상
+- code: '000720'
+  name: 현대건설
   market: KOSPI
 - code: '064350'
   name: 현대로템
@@ -2851,14 +2851,14 @@ kr_stocks_list:
 - code: '307950'
   name: 현대오토에버
   market: KOSPI
-- code: '000720'
-  name: 현대건설
-  market: KOSPI
-- code: '005387'
-  name: 현대차2우B
+- code: '001450'
+  name: 현대해상
   market: KOSPI
 - code: '086280'
   name: 현대글로비스
+  market: KOSPI
+- code: '005387'
+  name: 현대차2우B
   market: KOSPI
 - code: '004020'
   name: 현대제철
@@ -3049,11 +3049,11 @@ kr_stocks_list:
 - code: '285690'
   name: FOCUS ESG리더스
   market: KOSPI
-- code: '078930'
-  name: GS
-  market: KOSPI
 - code: '006360'
   name: GS건설
+  market: KOSPI
+- code: '078930'
+  name: GS
   market: KOSPI
 - code: '007070'
   name: GS리테일
@@ -3085,9 +3085,6 @@ kr_stocks_list:
 - code: '011200'
   name: HMM
   market: KOSPI
-- code: '204320'
-  name: HL만도
-  market: KOSPI
 - code: '267270'
   name: HD건설기계
   market: KOSPI
@@ -3102,6 +3099,9 @@ kr_stocks_list:
   market: KOSPI
 - code: '395270'
   name: HANARO Fn K-반도체
+  market: KOSPI
+- code: '204320'
+  name: HL만도
   market: KOSPI
 - code: '139130'
   name: iM금융지주
@@ -3145,23 +3145,17 @@ kr_stocks_list:
 - code: '105560'
   name: KB금융
   market: KOSPI
-- code: '069500'
-  name: KODEX 200
-  market: KOSPI
 - code: '008970'
   name: KBI동양철관
   market: KOSPI
-- code: '233740'
-  name: KODEX 코스닥150레버리지
-  market: KOSPI
-- code: '122630'
-  name: KODEX 레버리지
-  market: KOSPI
-- code: '498400'
-  name: KODEX 200타겟위클리커버드콜
-  market: KOSPI
 - code: '252670'
   name: KODEX 200선물인버스2X
+  market: KOSPI
+- code: '069500'
+  name: KODEX 200
+  market: KOSPI
+- code: '233740'
+  name: KODEX 코스닥150레버리지
   market: KOSPI
 - code: '033780'
   name: KT&G
@@ -3172,26 +3166,32 @@ kr_stocks_list:
 - code: '030200'
   name: KT
   market: KOSPI
+- code: '379800'
+  name: KODEX 미국S&P500
+  market: KOSPI
+- code: '379810'
+  name: KODEX 미국나스닥100
+  market: KOSPI
 - code: '066570'
   name: LG전자
   market: KOSPI
 - code: '064400'
   name: LG씨엔에스
   market: KOSPI
-- code: '373220'
-  name: LG에너지솔루션
-  market: KOSPI
 - code: '010120'
   name: LS ELECTRIC
+  market: KOSPI
+- code: '373220'
+  name: LG에너지솔루션
   market: KOSPI
 - code: '011070'
   name: LG이노텍
   market: KOSPI
-- code: '051910'
-  name: LG화학
-  market: KOSPI
 - code: '034220'
   name: LG디스플레이
+  market: KOSPI
+- code: '051910'
+  name: LG화학
   market: KOSPI
 - code: '003550'
   name: LG
@@ -3460,17 +3460,17 @@ kr_stocks_list:
 - code: '104200'
   name: NHN벅스
   market: KOSDAQ
-- code: '379800'
-  name: KODEX 미국S&P500
-  market: KOSPI
-- code: '379810'
-  name: KODEX 미국나스닥100
-  market: KOSPI
 - code: '459580'
   name: KODEX CD금리액티브(합성)
   market: KOSPI
 - code: '278530'
   name: KODEX 200TR
+  market: KOSPI
+- code: '498400'
+  name: KODEX 200타겟위클리커버드콜
+  market: KOSPI
+- code: '229200'
+  name: KODEX 코스닥150
   market: KOSPI
 - code: '310970'
   name: TIGER MSCI Korea TR
