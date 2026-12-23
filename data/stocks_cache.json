@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T21:19:26+09:00",
+  "updated_at": "2026-12-23T12:49:59+09:00",
   "kr_port": [
 
   ],
@@ -7,10 +7,10 @@
     {
       "code": "095610",
       "name": "테스",
-      "price": "102,500",
-      "change": "-9,500",
-      "change_pct": -8.48,
-      "direction": "FALLING",
+      "price": "104,600",
+      "change": "1,700",
+      "change_pct": 1.65,
+      "direction": "RISING",
       "market": "KOSDAQ",
       "market_cap_eok": null,
       "market_cap_formatted": null,
@@ -36,15 +36,20 @@
     {
       "code": "317330",
       "name": "덕산테코피아",
-      "price": "8,520",
-      "change": "-370",
-      "change_pct": -4.16,
+      "price": "8,130",
+      "change": "-390",
+      "change_pct": -4.58,
       "direction": "FALLING",
       "market": "KOSDAQ",
       "market_cap_eok": null,
       "market_cap_formatted": null,
       "investor_streaks": null,
       "disclosure": [
+        {
+          "title": "(주)덕산테코피아 주식소각 결정",
+          "datetime": "2026-12-23",
+          "url": "https://finance.naver.com/item/news_notice_read.naver?no=243873005&code=317330&page_notice="
+        },
         {
           "title": "(주)덕산테코피아 주주명부폐쇄기간 또는 기준일 설정",
           "datetime": "2026-12-16",
@@ -54,21 +59,16 @@
           "title": "(주)덕산테코피아 (정정)타인에대한채무보증결정",
           "datetime": "2026-12-01",
           "url": "https://finance.naver.com/item/news_notice_read.naver?no=209365301&code=317330&page_notice="
-        },
-        {
-          "title": "(주)덕산테코피아 (정정)타인에대한채무보증결정",
-          "datetime": "2026-12-01",
-          "url": "https://finance.naver.com/item/news_notice_read.naver?no=209362041&code=317330&page_notice="
         }
       ]
     },
     {
       "code": "015760",
       "name": "한국전력",
-      "price": "26,300",
-      "change": "-850",
-      "change_pct": -3.13,
-      "direction": "FALLING",
+      "price": "26,750",
+      "change": "500",
+      "change_pct": 1.9,
+      "direction": "RISING",
       "market": "KOSPI",
       "market_cap_eok": null,
       "market_cap_formatted": null,
@@ -94,9 +94,9 @@
     {
       "code": "004170",
       "name": "신세계",
-      "price": "278,500",
-      "change": "18,500",
-      "change_pct": 7.12,
+      "price": "291,000",
+      "change": "14,000",
+      "change_pct": 5.05,
       "direction": "RISING",
       "market": "KOSPI",
       "market_cap_eok": null,
@@ -123,10 +123,10 @@
     {
       "code": "278470",
       "name": "에이피알",
-      "price": "282,000",
-      "change": "-2,500",
-      "change_pct": -0.88,
-      "direction": "FALLING",
+      "price": "295,000",
+      "change": "12,000",
+      "change_pct": 4.24,
+      "direction": "RISING",
       "market": "KOSPI",
       "market_cap_eok": null,
       "market_cap_formatted": null,
@@ -160,26 +160,26 @@
     {
       "code": "GOOGL",
       "name": "Alphabet Inc.",
-      "price": "388,333",
-      "price_usd": "$290.16",
-      "change": "10,265",
-      "change_pct": 0.03,
-      "direction": "RISING",
+      "price": "387,710",
+      "price_usd": "$289.92",
+      "change": "321",
+      "change_pct": -0.0,
+      "direction": "FALLING",
       "currency": "USD",
       "market": "US",
       "category": "us_watch",
       "fics": "Internet Content & Information",
-      "per": 18.8,
-      "market_cap_eok": 47741626,
-      "market_cap_formatted": "4,774.2조",
+      "per": 18.7,
+      "market_cap_eok": 47665070,
+      "market_cap_formatted": "4,766.5조",
       "market_cap_usd_formatted": "$3.6T",
       "analyst_target": {
-        "avg": 524314,
-        "avg_formatted": "524,314",
+        "avg": 523907,
+        "avg_formatted": "523,907",
         "avg_usd": "$391.76",
         "count": 56
       },
-      "upside_pct": 35.0
+      "upside_pct": 35.1
     }
   ],
   "us_watch": [
