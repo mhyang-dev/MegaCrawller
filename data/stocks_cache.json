@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T12:49:59+09:00",
+  "updated_at": "2026-12-23T20:02:34+09:00",
   "kr_port": [
 
   ],
@@ -7,9 +7,9 @@
     {
       "code": "095610",
       "name": "테스",
-      "price": "104,600",
-      "change": "1,700",
-      "change_pct": 1.65,
+      "price": "105,300",
+      "change": "2,400",
+      "change_pct": 2.33,
       "direction": "RISING",
       "market": "KOSDAQ",
       "market_cap_eok": null,
@@ -36,9 +36,9 @@
     {
       "code": "317330",
       "name": "덕산테코피아",
-      "price": "8,130",
-      "change": "-390",
-      "change_pct": -4.58,
+      "price": "8,320",
+      "change": "-200",
+      "change_pct": -2.35,
       "direction": "FALLING",
       "market": "KOSDAQ",
       "market_cap_eok": null,
@@ -65,9 +65,9 @@
     {
       "code": "015760",
       "name": "한국전력",
-      "price": "26,750",
-      "change": "500",
-      "change_pct": 1.9,
+      "price": "27,100",
+      "change": "850",
+      "change_pct": 3.24,
       "direction": "RISING",
       "market": "KOSPI",
       "market_cap_eok": null,
@@ -123,9 +123,9 @@
     {
       "code": "278470",
       "name": "에이피알",
-      "price": "295,000",
-      "change": "12,000",
-      "change_pct": 4.24,
+      "price": "297,500",
+      "change": "14,500",
+      "change_pct": 5.12,
       "direction": "RISING",
       "market": "KOSPI",
       "market_cap_eok": null,
@@ -160,7 +160,7 @@
     {
       "code": "GOOGL",
       "name": "Alphabet Inc.",
-      "price": "387,710",
+      "price": "388,055",
       "price_usd": "$289.92",
       "change": "321",
       "change_pct": -0.0,
@@ -170,12 +170,12 @@
       "category": "us_watch",
       "fics": "Internet Content & Information",
       "per": 18.7,
-      "market_cap_eok": 47665070,
-      "market_cap_formatted": "4,766.5조",
+      "market_cap_eok": 47707485,
+      "market_cap_formatted": "4,770.7조",
       "market_cap_usd_formatted": "$3.6T",
       "analyst_target": {
-        "avg": 523907,
-        "avg_formatted": "523,907",
+        "avg": 524373,
+        "avg_formatted": "524,373",
         "avg_usd": "$391.76",
         "count": 56
       },
