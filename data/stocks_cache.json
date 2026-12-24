@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T13:00:08+09:00",
+  "updated_at": "2026-12-24T20:03:55+09:00",
   "kr_port": [
 
   ],
@@ -7,9 +7,9 @@
     {
       "code": "095610",
       "name": "테스",
-      "price": "109,000",
-      "change": "4,600",
-      "change_pct": 4.41,
+      "price": "109,800",
+      "change": "5,400",
+      "change_pct": 5.17,
       "direction": "RISING",
       "market": "KOSDAQ",
       "market_cap_eok": null,
@@ -36,9 +36,9 @@
     {
       "code": "317330",
       "name": "덕산테코피아",
-      "price": "8,090",
-      "change": "-130",
-      "change_pct": -1.58,
+      "price": "8,100",
+      "change": "-120",
+      "change_pct": -1.46,
       "direction": "FALLING",
       "market": "KOSDAQ",
       "market_cap_eok": null,
@@ -65,9 +65,9 @@
     {
       "code": "015760",
       "name": "한국전력",
-      "price": "27,500",
-      "change": "350",
-      "change_pct": 1.29,
+      "price": "27,350",
+      "change": "200",
+      "change_pct": 0.74,
       "direction": "RISING",
       "market": "KOSPI",
       "market_cap_eok": null,
@@ -94,15 +94,20 @@
     {
       "code": "004170",
       "name": "신세계",
-      "price": "284,500",
-      "change": "-3,500",
-      "change_pct": -1.22,
-      "direction": "FALLING",
+      "price": "288,000",
+      "change": "0",
+      "change_pct": 0.0,
+      "direction": "UNCHANGED",
       "market": "KOSPI",
       "market_cap_eok": null,
       "market_cap_formatted": null,
       "investor_streaks": null,
       "disclosure": [
+        {
+          "title": "(주)신세계 변경상장(주식소각)",
+          "datetime": "2026-12-24",
+          "url": "https://finance.naver.com/item/news_notice_read.naver?no=246167917&code=004170&page_notice="
+        },
         {
           "title": "(주)신세계 영업(잠정)실적(공정공시)",
           "datetime": "2026-12-09",
@@ -112,20 +117,15 @@
           "title": "(주)신세계 주주명부폐쇄기간 또는 기준일 설정",
           "datetime": "2026-12-08",
           "url": "https://finance.naver.com/item/news_notice_read.naver?no=217886846&code=004170&page_notice="
-        },
-        {
-          "title": "(주)신세계 기업설명회(IR) 개최(안내공시)",
-          "datetime": "2026-11-17",
-          "url": "https://finance.naver.com/item/news_notice_read.naver?no=192922735&code=004170&page_notice="
         }
       ]
     },
     {
       "code": "278470",
       "name": "에이피알",
-      "price": "283,000",
-      "change": "-13,000",
-      "change_pct": -4.39,
+      "price": "284,500",
+      "change": "-11,500",
+      "change_pct": -3.89,
       "direction": "FALLING",
       "market": "KOSPI",
       "market_cap_eok": null,
@@ -160,9 +160,9 @@
     {
       "code": "GOOGL",
       "name": "Alphabet Inc.",
-      "price": "386,544",
+      "price": "386,306",
       "price_usd": "$289.42",
-      "change": "668",
+      "change": "667",
       "change_pct": -0.0,
       "direction": "FALLING",
       "currency": "USD",
@@ -170,12 +170,12 @@
       "category": "us_watch",
       "fics": "Internet Content & Information",
       "per": 18.7,
-      "market_cap_eok": 47521666,
-      "market_cap_formatted": "4,752.2조",
+      "market_cap_eok": 47492490,
+      "market_cap_formatted": "4,749.2조",
       "market_cap_usd_formatted": "$3.6T",
       "analyst_target": {
-        "avg": 523233,
-        "avg_formatted": "523,233",
+        "avg": 522912,
+        "avg_formatted": "522,912",
         "avg_usd": "$391.76",
         "count": 56
       },
