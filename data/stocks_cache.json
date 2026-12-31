@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T13:02:07+09:00",
+  "updated_at": "2026-12-31T21:05:01+09:00",
   "kr_port": [
 
   ],
@@ -75,6 +75,11 @@
       "investor_streaks": null,
       "disclosure": [
         {
+          "title": "한국전력공사(주) 주주총회소집결의",
+          "datetime": "2026-12-30",
+          "url": "https://finance.naver.com/item/news_notice_read.naver?no=254423220&code=015760&page_notice="
+        },
+        {
           "title": "한국전력공사(주) 풍문 또는 보도에 대한 해명(미확정)",
           "datetime": "2026-12-30",
           "url": "https://finance.naver.com/item/news_notice_read.naver?no=253770843&code=015760&page_notice="
@@ -83,11 +88,6 @@
           "title": "한국전력공사(주) 기타 경영사항(자율공시)(배당기준일 변경 안내)",
           "datetime": "2026-12-08",
           "url": "https://finance.naver.com/item/news_notice_read.naver?no=217863299&code=015760&page_notice="
-        },
-        {
-          "title": "한국전력공사(주) 임시주주총회 결과",
-          "datetime": "2026-12-07",
-          "url": "https://finance.naver.com/item/news_notice_read.naver?no=216734996&code=015760&page_notice="
         }
       ]
     },
@@ -160,9 +160,9 @@
     {
       "code": "GOOGL",
       "name": "Alphabet Inc.",
-      "price": "374,980",
+      "price": "375,259",
       "price_usd": "$282.05",
-      "change": "4,653",
+      "change": "4,657",
       "change_pct": -0.01,
       "direction": "FALLING",
       "currency": "USD",
@@ -170,12 +170,12 @@
       "category": "us_watch",
       "fics": "Internet Content & Information",
       "per": 18.2,
-      "market_cap_eok": 46100016,
-      "market_cap_formatted": "4,610.0조",
+      "market_cap_eok": 46134345,
+      "market_cap_formatted": "4,613.4조",
       "market_cap_usd_formatted": "$3.5T",
       "analyst_target": {
-        "avg": 523068,
-        "avg_formatted": "523,068",
+        "avg": 523457,
+        "avg_formatted": "523,457",
         "avg_usd": "$393.44",
         "count": 56
       },
