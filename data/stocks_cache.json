@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T20:27:15+09:00",
+  "updated_at": "2026-12-31T13:02:07+09:00",
   "kr_port": [
 
   ],
@@ -75,6 +75,11 @@
       "investor_streaks": null,
       "disclosure": [
         {
+          "title": "한국전력공사(주) 풍문 또는 보도에 대한 해명(미확정)",
+          "datetime": "2026-12-30",
+          "url": "https://finance.naver.com/item/news_notice_read.naver?no=253770843&code=015760&page_notice="
+        },
+        {
           "title": "한국전력공사(주) 기타 경영사항(자율공시)(배당기준일 변경 안내)",
           "datetime": "2026-12-08",
           "url": "https://finance.naver.com/item/news_notice_read.naver?no=217863299&code=015760&page_notice="
@@ -83,11 +88,6 @@
           "title": "한국전력공사(주) 임시주주총회 결과",
           "datetime": "2026-12-07",
           "url": "https://finance.naver.com/item/news_notice_read.naver?no=216734996&code=015760&page_notice="
-        },
-        {
-          "title": "한국전력공사(주) 해외증권거래소등에신고한주요공시사항의국내신고",
-          "datetime": "2026-11-25",
-          "url": "https://finance.naver.com/item/news_notice_read.naver?no=201598998&code=015760&page_notice="
         }
       ]
     },
@@ -160,26 +160,26 @@
     {
       "code": "GOOGL",
       "name": "Alphabet Inc.",
-      "price": "380,118",
-      "price_usd": "$285.55",
-      "change": "6,137",
-      "change_pct": -0.02,
+      "price": "374,980",
+      "price_usd": "$282.05",
+      "change": "4,653",
+      "change_pct": -0.01,
       "direction": "FALLING",
       "currency": "USD",
       "market": "US",
       "category": "us_watch",
       "fics": "Internet Content & Information",
-      "per": 18.4,
-      "market_cap_eok": 46731759,
-      "market_cap_formatted": "4,673.2조",
+      "per": 18.2,
+      "market_cap_eok": 46100016,
+      "market_cap_formatted": "4,610.0조",
       "market_cap_usd_formatted": "$3.5T",
       "analyst_target": {
-        "avg": 523744,
-        "avg_formatted": "523,744",
+        "avg": 523068,
+        "avg_formatted": "523,068",
         "avg_usd": "$393.44",
         "count": 56
       },
-      "upside_pct": 37.8
+      "upside_pct": 39.5
     }
   ],
   "us_watch": [
