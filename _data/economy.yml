@@ -1,5 +1,5 @@
 ---
-fetched_at: 2027-01-01 13:16 KST
+fetched_at: 2027-01-01 22:16 KST
 kr_indices:
 - code: KOSPI
   name: KOSPI
@@ -28,8 +28,8 @@ us_indices:
   direction: FALLING
 - code: "^DJI"
   name: Dow Jones
-  price: '49520.8'
-  change: "-935.14"
+  price: '49520.78'
+  change: "-935.16"
   change_pct: -1.85
   direction: FALLING
 fx_rates:
@@ -47,9 +47,9 @@ fx_rates:
   direction: FALLING
 - code: JPYKRW=X
   name: 100JPY/KRW
-  price: '812.0'
-  change: "-9.0"
-  change_pct: -1.1
+  price: '813.0'
+  change: "-8.0"
+  change_pct: -0.97
   direction: FALLING
 - code: CNYKRW=X
   name: CNY/KRW
