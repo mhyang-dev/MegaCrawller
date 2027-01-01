@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T21:05:01+09:00",
+  "updated_at": "2027-01-01T13:19:06+09:00",
   "kr_port": [
 
   ],
@@ -160,26 +160,26 @@
     {
       "code": "GOOGL",
       "name": "Alphabet Inc.",
-      "price": "375,259",
-      "price_usd": "$282.05",
-      "change": "4,657",
-      "change_pct": -0.01,
+      "price": "373,163",
+      "price_usd": "$281.25",
+      "change": "1,061",
+      "change_pct": -0.0,
       "direction": "FALLING",
       "currency": "USD",
       "market": "US",
       "category": "us_watch",
       "fics": "Internet Content & Information",
       "per": 18.2,
-      "market_cap_eok": 46134345,
-      "market_cap_formatted": "4,613.4조",
+      "market_cap_eok": 45876598,
+      "market_cap_formatted": "4,587.7조",
       "market_cap_usd_formatted": "$3.5T",
       "analyst_target": {
-        "avg": 523457,
-        "avg_formatted": "523,457",
+        "avg": 522013,
+        "avg_formatted": "522,013",
         "avg_usd": "$393.44",
         "count": 56
       },
-      "upside_pct": 39.5
+      "upside_pct": 39.9
     }
   ],
   "us_watch": [
